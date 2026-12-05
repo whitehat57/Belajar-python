@@ -32,7 +32,7 @@ Selamat datang di **Belajar Programming** — kumpulan modul pembelajaran pemrog
 - Building REST APIs
 - Authentication & Database
 
-> **Status:** 🚧 Dalam pengembangan
+> **Status:** ✅ Materi tersedia
 </div>
 
 <div style="flex: 1; min-width: 280px; padding: 24px; border: 1px solid #e0e0e0; border-radius: 12px; background: #fafafa;">
@@ -45,7 +45,7 @@ Selamat datang di **Belajar Programming** — kumpulan modul pembelajaran pemrog
 - Responsive Design
 - Project: Landing Page & Dashboard
 
-> **Status:** 🚧 Dalam pengembangan
+> **Status:** ✅ Materi tersedia
 </div>
 
 </div>

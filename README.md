@@ -9,8 +9,8 @@ Repositori ini berisi modul pembelajaran pemrograman yang terorganisir ke dalam 
 | Modul | Deskripsi | Status |
 |-------|-----------|--------|
 | **[🐍 Belajar Python](./python)** | Dasar Python, OOP, modules, hingga project cybersecurity (packet sniffer, port scanner, wordlist generator) | ✅ Ada materi |
-| **[🟨 Belajar JavaScript](./javascript)** | Dasar JavaScript, DOM, Async/Await, ES6+, Modules, Node.js, Express, REST API | 🚧 Placeholder |
-| **[🌐 Belajar HTML & CSS](./html-css)** | Semantic HTML, Forms, Accessibility, CSS Box Model, Flexbox/Grid, Animations, Responsive Design, Projects | 🚧 Placeholder |
+| **[🟨 Belajar JavaScript](./javascript)** | Dasar JavaScript, DOM, Async/Await, ES6+, Modules, Node.js, Express, REST API | ✅ Materi tersedia |
+| **[🌐 Belajar HTML & CSS](./html-css)** | Semantic HTML, Forms, Accessibility, CSS Box Model, Flexbox/Grid, Animations, Responsive Design, Projects | ✅ Materi tersedia |
 
 ---
 
@@ -26,12 +26,13 @@ Belajar-python/
 ├── python/                    # 🐍 MODUL PYTHON
 │   ├── gitbook.yaml           # Config space Python
 │   ├── SUMMARY.md             # Table of Contents Python
-│   ├── fundamentals/          # Dasar-dasar Python (menunggu materi)
+│   ├── fundamentals/          # Dasar-dasar Python
 │   │   ├── 01-basics.md
 │   │   ├── 02-control-flow.md
-│   │   ├── 03-functions.md
-│   │   ├── 04-oop.md
-│   │   └── 05-modules-packages.md
+│   │   ├── 03-data-structures.md
+│   │   ├── 04-functions.md
+│   │   ├── 05-oop.md
+│   │   └── 06-modules-packages.md
 │   ├── cybersecurity/         # Project cybersecurity (existing)
 │   │   ├── 01-python-fundamentals.md
 │   │   ├── 02-network-programming.md
@@ -90,9 +91,10 @@ Setiap space punya navigasi sendiri (`SUMMARY.md`) dan config sendiri (`gitbook.
 
 ## 📝 Catatan Pengembangan
 
-- **Python**: Materi cybersecurity sudah ada (6 file). Folder `fundamentals/` masih kosong — menunggu materi dasar Python.
-- **JavaScript & HTML/CSS**: Hanya struktur folder + placeholder `SUMMARY.md`. Materi akan ditambahkan setelah sumber disediakan.
-- Setiap modul terpisah total — bisa dikembangkan paralel tanpa konflik.
+- **Python**: Materi fundamentals dan project cybersecurity tersedia.
+- **JavaScript**: Materi fundamentals serta Node.js dan Express tersedia.
+- **HTML & CSS**: Materi HTML, CSS, dan project tersedia.
+- Setiap modul memiliki navigasi sendiri melalui `SUMMARY.md`.
 
 ---
 

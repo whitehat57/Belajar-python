@@ -14,5 +14,3 @@
 ## Projects
 - [Project: Landing Page](projects/01-landing-page.md)
 - [Project: Dashboard UI](projects/02-dashboard.md)
-
-> **Catatan:** Materi akan ditambahkan setelah sumber disediakan.

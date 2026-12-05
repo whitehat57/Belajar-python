@@ -11,5 +11,3 @@
 - [Introduction to Node.js](nodejs/01-intro.md)
 - [Express.js Basics](nodejs/02-express.md)
 - [Building REST APIs](nodejs/03-api-building.md)
-
-> **Catatan:** Materi akan ditambahkan setelah sumber disediakan.
