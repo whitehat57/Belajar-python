@@ -97,25 +97,9 @@ File `__init__.py` membuat package mudah dikenali dan dapat digunakan untuk inis
 
 ## 6.5 Memasang package pihak ketiga
 
-Package pihak ketiga dipasang terpisah dari standard library. Praktik yang baik adalah menggunakan virtual environment agar dependency project terisolasi:
+Package pihak ketiga dipasang terpisah dari standard library. Buat dan aktifkan virtual environment terlebih dahulu agar dependency project terisolasi. Langkah lengkapnya dibahas pada [Virtual Environment dan pip](09-virtual-environments.md).
 
-```bash
-python -m venv .venv
-```
-
-Aktifkan environment sesuai sistem operasi:
-
-```bash
-# Linux atau macOS
-source .venv/bin/activate
-```
-
-```powershell
-# Windows PowerShell
-.\.venv\Scripts\Activate.ps1
-```
-
-Setelah aktif, package dapat dipasang menggunakan `pip`, misalnya:
+Setelah environment aktif, pasang package menggunakan `pip`, misalnya:
 
 ```bash
 python -m pip install nama-package
@@ -141,4 +125,4 @@ Susun ulang program pencatatan belanja dari modul sebelumnya:
 
 ---
 
-Setelah menyelesaikan Fundamentals, lanjutkan ke [Python Fundamentals untuk Cybersecurity](../cybersecurity/01-python-fundamentals.md).
+Lanjutkan ke [File Handling dan JSON/CSV](07-file-handling.md).
