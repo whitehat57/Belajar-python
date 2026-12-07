@@ -89,3 +89,14 @@ Buat file `README.md` yang menjelaskan:
 6. Contoh penggunaan.
 7. Batasan aplikasi.
 8. Etika penggunaan.
+
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Aplikasi berbasis terminal / CLI | Program yang dijalankan dan dikendalikan melalui perintah atau menu di terminal. |
+| Modular | Program dibagi menjadi file atau bagian kecil dengan tugas yang jelas. |
+| Validasi input | Pemeriksaan bahwa data yang dimasukkan sesuai aturan sebelum diproses. |
+| Exception handling | Cara menangani error yang muncul saat program berjalan agar kegagalan dapat dijelaskan dengan baik. |
+| Dependency | Package tambahan yang dibutuhkan agar fitur program dapat dijalankan. |
+| Dokumentasi | Petunjuk yang menjelaskan tujuan, instalasi, cara menggunakan, dan batasan program. |

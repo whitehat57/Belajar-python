@@ -109,6 +109,18 @@ Buat program yang membaca nilai siswa dari CSV, menghitung rata-rata, lalu menyi
 - Module `json` mengolah data terstruktur; module `csv` mengolah data tabular.
 - Data teks dari file perlu divalidasi dan dikonversi sebelum digunakan.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Path | Alamat atau lokasi file di dalam folder. |
+| Path relatif | Lokasi file yang dihitung dari folder kerja saat program dijalankan. |
+| Encoding | Aturan untuk mengubah teks menjadi data yang disimpan; UTF-8 mendukung banyak jenis karakter. |
+| JSON | Format teks untuk menyimpan data terstruktur, seperti object dan daftar. |
+| CSV | Format teks untuk menyimpan data berbentuk baris dan kolom. |
+| Serialisasi | Mengubah data program menjadi bentuk yang dapat disimpan atau dikirim, seperti JSON. |
+| Context manager | Mekanisme `with` yang mengatur awal dan akhir pemakaian sumber daya, seperti file. |
+
 ---
 
 Lanjutkan ke [Error Handling](08-error-handling.md).

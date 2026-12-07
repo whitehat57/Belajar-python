@@ -181,3 +181,16 @@ Kembangkan PyPortScan dengan fitur:
 3. Mengapa scanner menggunakan timeout?
 4. Apa perbedaan connection refused dan timeout?
 5. Mengapa hasil port scanner tidak selalu menggambarkan kondisi jaringan secara sempurna?
+
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Host | Perangkat atau komputer yang terhubung ke jaringan. |
+| Port terbuka | Port yang menerima koneksi karena layanan terkait sedang menunggu komunikasi. |
+| Port tertutup | Port yang dapat dijangkau tetapi tidak menerima koneksi pada saat diperiksa. |
+| Unreachable / tidak terjangkau | Program tidak mendapat koneksi; penyebabnya bisa port, firewall, atau jalur jaringan. |
+| Firewall | Sistem yang mengizinkan atau membatasi lalu lintas jaringan berdasarkan aturan. |
+| Routing | Proses menentukan jalur yang dilalui data dari sumber ke tujuan. |
+| Service | Program yang menyediakan fungsi melalui jaringan, misalnya web server. |
+| Return value | Nilai hasil yang diberikan kembali oleh function atau metode. |

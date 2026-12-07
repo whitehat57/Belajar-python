@@ -93,6 +93,16 @@ Pisahkan perhitungan ke dalam function dan pastikan hasil akhirnya menggunakan `
 - Parameter menerima data dan `return` mengembalikan hasil.
 - Scope menentukan bagian program yang dapat mengakses sebuah variable.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Parameter | Nama tempat function menerima data. |
+| Argumen | Nilai nyata yang diberikan saat function dipanggil. |
+| Return value | Nilai yang dikirim kembali oleh function melalui `return`. |
+| Scope | Bagian program tempat sebuah variable dapat digunakan. |
+| Variable lokal | Variable yang hanya tersedia di dalam function tempat ia dibuat. |
+
 ---
 
 Lanjutkan ke [Object-Oriented Programming](05-oop.md).

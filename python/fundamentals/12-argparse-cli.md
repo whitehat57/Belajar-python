@@ -103,6 +103,16 @@ Buat CLI pembaca file CSV yang menerima path file melalui argumen positional dan
 - `type` dapat membantu mengonversi input dasar.
 - Pisahkan logika program dari parsing argumen agar lebih mudah diuji.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| CLI | Cara menggunakan program dengan mengetik perintah di terminal. |
+| Argumen | Nilai atau pilihan yang diberikan saat perintah program dijalankan. |
+| Argumen positional | Argumen yang dikenali dari urutannya, seperti nama file setelah nama program. |
+| Argumen optional | Pilihan tambahan yang biasanya diawali tanda seperti `--label`. |
+| Parser | Bagian program yang membaca dan mengartikan argumen. |
+
 ---
 
 Lanjutkan ke [Logging](13-logging.md).

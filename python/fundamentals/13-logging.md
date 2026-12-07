@@ -109,6 +109,16 @@ Tambahkan logger pada CLI dari modul sebelumnya. Gunakan level yang sesuai dan p
 - `logger.exception()` menyertakan traceback di dalam blok `except`.
 - Jangan menulis informasi rahasia ke log.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Log | Catatan yang dibuat program tentang proses atau masalah yang terjadi. |
+| Logger | Alat yang digunakan kode untuk membuat dan mengirim pesan log. |
+| Log level | Tingkat kepentingan pesan, misalnya `INFO` atau `ERROR`. |
+| Traceback | Rangkaian lokasi kode yang membantu menemukan sumber error. |
+| Entry point | Bagian awal program tempat konfigurasi dan proses utama dimulai. |
+
 ---
 
 Setelah menyelesaikan Fundamentals, lanjutkan ke [Python Fundamentals untuk Cybersecurity](../cybersecurity/01-python-fundamentals.md).

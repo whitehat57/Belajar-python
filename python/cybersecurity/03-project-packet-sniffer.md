@@ -203,3 +203,16 @@ Kembangkan PySniffer dengan fitur:
 3. Mengapa paket harus diperiksa berdasarkan layer?
 4. Apa perbedaan TCP dan UDP pada packet capture?
 5. Apakah semua paket dalam jaringan dapat ditangkap oleh satu interface? Jelaskan.
+
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Packet / paket | Potongan data yang dikirim melalui jaringan. |
+| Packet capture | Proses menerima dan mengamati paket yang melewati interface jaringan. |
+| Network interface | Penghubung perangkat ke jaringan, seperti kartu Wi-Fi. |
+| Protocol layer | Lapisan informasi yang menjelaskan bagaimana bagian paket harus dibaca. |
+| Metadata | Informasi tentang komunikasi, seperti alamat dan port, bukan isi pesan itu sendiri. |
+| Payload | Isi utama yang dibawa paket; contoh ini tidak menampilkan payload sensitif. |
+| Packet handler | Function yang dipanggil setiap kali paket diterima untuk diproses. |
+| Timestamp | Catatan tanggal dan waktu saat suatu paket diamati. |

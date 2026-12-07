@@ -86,6 +86,16 @@ Tambahkan anotasi ke function yang membaca daftar tugas dari JSON. Nyatakan tipe
 - Python tidak menegakkan type hints secara otomatis saat runtime.
 - Validasi tetap diperlukan untuk input yang tidak tepercaya.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Type hint | Petunjuk tentang jenis nilai yang diharapkan pada variable atau function. |
+| Anotasi | Catatan tipe yang ditulis di kode, misalnya `name: str`. |
+| Runtime | Waktu ketika program benar-benar sedang dijalankan. |
+| Static type checker | Alat yang memeriksa kecocokan tipe dari kode sebelum program dijalankan. |
+| Tipe opsional | Tipe yang mungkin berisi nilai tertentu atau `None` jika nilainya belum tersedia. |
+
 ---
 
 Lanjutkan ke [Membuat CLI dengan argparse](12-argparse-cli.md).

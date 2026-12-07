@@ -235,3 +235,14 @@ Kembangkan PyWordGen dengan fitur:
 4. Bagaimana `itertools.product()` bekerja?
 5. Mengapa jumlah kombinasi dapat meningkat dengan cepat?
 6. Mengapa program generator perlu memiliki batas output?
+
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Data sintetis | Data buatan untuk latihan atau pengujian, bukan data nyata milik seseorang. |
+| Transformasi string | Perubahan pada teks, seperti mengubah huruf menjadi kapital. |
+| Nested loop | Perulangan yang berada di dalam perulangan lain. |
+| Iterable | Objek yang itemnya dapat dibaca satu per satu, seperti list atau string. |
+| Product / hasil kali Kartesius | Semua pasangan yang mungkin dari dua kelompok nilai. |
+| Batas output | Batas jumlah hasil yang dibuat agar program tidak menghabiskan waktu atau ruang penyimpanan berlebihan. |

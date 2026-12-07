@@ -127,6 +127,17 @@ Buat program yang:
 - Pilih struktur data berdasarkan cara data akan digunakan.
 - Kumpulan data dapat diproses menggunakan perulangan dan fungsi bawaan.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Struktur data | Cara menyusun dan menyimpan kumpulan nilai agar mudah digunakan. |
+| Index | Nomor posisi item dalam urutan; di Python, posisi pertama bernomor `0`. |
+| Mutable | Dapat diubah setelah dibuat, seperti `list` dan `dict`. |
+| Immutable | Tidak dapat diubah setelah dibuat, seperti `tuple`. |
+| Key dan value | Pada dictionary, key adalah nama untuk mencari data dan value adalah data yang disimpan. |
+| Duplikat | Nilai yang muncul lebih dari sekali dalam kumpulan data. |
+
 ---
 
 Lanjutkan ke [Functions dan Scope](04-functions.md).

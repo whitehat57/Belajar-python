@@ -131,3 +131,16 @@ Amati perbedaannya.
 3. Apa fungsi timeout?
 4. Apa yang terjadi jika koneksi ditolak?
 5. Mengapa kita menggunakan localhost dalam praktik awal?
+
+## Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Interface jaringan | Bagian perangkat yang menghubungkannya ke jaringan, misalnya Wi-Fi atau Ethernet. |
+| Transport layer | Bagian komunikasi jaringan yang mengatur pengiriman data antar aplikasi. |
+| TCP | Protokol yang membangun koneksi dan memeriksa agar data sampai dengan urutan yang tepat. |
+| UDP | Protokol yang mengirim data tanpa membangun koneksi terlebih dahulu; penerimaan dan urutan data tidak dijamin. |
+| Socket | Titik komunikasi yang digunakan program untuk mengirim atau menerima data melalui jaringan. |
+| IPv4 | Versi alamat IP yang umum ditulis sebagai empat angka, seperti `127.0.0.1`. |
+| Loopback / localhost | Alamat khusus yang mengarah kembali ke komputer yang sedang digunakan. |
+| Port | Nomor pintu komunikasi untuk layanan tertentu di perangkat. |

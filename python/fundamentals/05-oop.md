@@ -94,6 +94,17 @@ Uji class dengan membuat dua object playlist yang menyimpan data berbeda.
 - Attribute menyimpan data, sedangkan method menjalankan perilaku.
 - Gunakan OOP saat data dan perilaku memang saling berkaitan.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| OOP | Cara menyusun program dengan object yang menggabungkan data dan perilaku. |
+| Class | Cetak biru yang menjelaskan data dan perilaku object. |
+| Instance | Satu object nyata yang dibuat dari sebuah class. |
+| Attribute | Data atau sifat yang dimiliki object, misalnya judul buku. |
+| Method | Function yang menjadi bagian dari class dan bekerja dengan object. |
+| Constructor | Bagian yang menyiapkan object saat dibuat; pada contoh Python digunakan `__init__()`. |
+
 ---
 
 Lanjutkan ke [Modules dan Packages](06-modules-packages.md).

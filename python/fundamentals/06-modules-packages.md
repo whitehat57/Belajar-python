@@ -123,6 +123,16 @@ Susun ulang program pencatatan belanja dari modul sebelumnya:
 - `if __name__ == "__main__":` memisahkan kode yang berjalan langsung dari kode yang diimpor.
 - Virtual environment membantu mengisolasi dependency setiap project.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Import | Memakai kode dari module lain di dalam program. |
+| Standard library | Kumpulan module bawaan Python yang tidak perlu dipasang terpisah. |
+| Package | Direktori yang mengelompokkan module terkait. |
+| Dependency | Library atau package lain yang dibutuhkan agar program bekerja. |
+| Entry point | File atau bagian awal yang menjalankan program, biasanya memanggil `main()`. |
+
 ---
 
 Lanjutkan ke [File Handling dan JSON/CSV](07-file-handling.md).

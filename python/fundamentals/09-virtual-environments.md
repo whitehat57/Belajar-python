@@ -98,6 +98,16 @@ Buat project kecil dengan satu dependency eksternal. Catat dependency ke `requir
 - `requirements.txt` mencatat dependency yang dibutuhkan project.
 - Commit file dependency, bukan direktori `.venv`.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Environment | Kumpulan pengaturan dan package yang digunakan saat program berjalan. |
+| Virtual environment | Environment Python terpisah untuk satu project. |
+| Package manager | Alat untuk memasang dan mengelola package; `pip` adalah package manager Python. |
+| Dependency | Package tambahan yang diperlukan oleh project. |
+| `.gitignore` | File yang memberi tahu Git file atau folder mana yang tidak perlu dimasukkan ke repository. |
+
 ---
 
 Lanjutkan ke [Testing dengan unittest](10-testing.md).

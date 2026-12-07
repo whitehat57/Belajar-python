@@ -88,6 +88,16 @@ Tambahkan test untuk seluruh aturan validasi `calculate_total()`. Pastikan test 
 - Jalankan test dengan `python -m unittest -v`.
 - Test yang baik memeriksa perilaku normal dan kondisi batas yang relevan.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Unit test | Pemeriksaan otomatis untuk satu bagian kecil program, misalnya satu function. |
+| Assertion | Pernyataan dalam test yang membandingkan hasil program dengan hasil yang diharapkan. |
+| Expected dan actual | Hasil yang seharusnya didapat dan hasil yang benar-benar diberikan program. |
+| Edge case | Situasi batas atau tidak biasa, seperti list kosong atau nilai nol. |
+| Test discovery | Proses `unittest` mencari file dan function test secara otomatis. |
+
 ---
 
 Lanjutkan ke [Type Hints](11-type-hints.md).

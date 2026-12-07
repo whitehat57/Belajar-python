@@ -139,6 +139,16 @@ Buat program yang meminta nama dan tahun lahir pengguna, lalu menampilkan nama s
 - Tipe data menentukan jenis nilai yang diolah.
 - `input()` menghasilkan string, sedangkan `print()` menampilkan hasil.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Syntax | Aturan penulisan instruksi yang dapat dipahami Python. |
+| Interpreter | Program yang membaca dan menjalankan kode Python. |
+| Indentasi | Jarak spasi di awal baris untuk menunjukkan kelompok instruksi. |
+| Konversi tipe | Mengubah nilai dari satu jenis data ke jenis lain, misalnya teks `"17"` menjadi angka `17`. |
+| F-string | Cara menyisipkan nilai variable ke dalam teks, ditandai dengan huruf `f` sebelum tanda kutip. |
+
 ---
 
 Lanjutkan ke [Control Flow](02-control-flow.md).

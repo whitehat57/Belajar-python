@@ -132,6 +132,15 @@ Uji juga nilai `0` dan pikirkan bagaimana program sebaiknya menangani masukan ya
 - `for` memproses urutan, sedangkan `while` mengulang selama kondisi benar.
 - `break` dan `continue` mengubah jalannya perulangan.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Control flow | Urutan dan pilihan langkah yang dijalankan program. |
+| Kondisi | Pernyataan yang hasilnya benar (`True`) atau salah (`False`). |
+| Iterasi | Satu putaran dalam perulangan. |
+| Perulangan tanpa akhir | Perulangan yang tidak berhenti karena kondisinya selalu benar atau tidak pernah berubah. |
+
 ---
 
 Lanjutkan ke [Struktur Data](03-data-structures.md).

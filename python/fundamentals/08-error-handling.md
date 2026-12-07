@@ -109,6 +109,16 @@ Tambahkan validasi ke program pembaca CSV dari modul sebelumnya. Tangani file ya
 - `else` berjalan ketika `try` berhasil; `finally` berjalan setelah keduanya.
 - Gunakan `raise` untuk menolak input yang melanggar aturan function.
 
+### Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Exception | Sinyal bahwa suatu operasi mengalami masalah saat program berjalan. |
+| Traceback | Jejak yang menunjukkan lokasi dan urutan kode saat error terjadi. |
+| Validasi | Pemeriksaan apakah input sesuai aturan sebelum digunakan. |
+| Cleanup | Langkah menutup atau merapikan sumber daya setelah dipakai. |
+| Exception spesifik | Jenis error tertentu, misalnya `FileNotFoundError`, yang dapat ditangani secara tepat. |
+
 ---
 
 Lanjutkan ke [Virtual Environment dan pip](09-virtual-environments.md).

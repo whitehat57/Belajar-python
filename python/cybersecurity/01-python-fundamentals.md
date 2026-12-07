@@ -298,3 +298,14 @@ import itertools
 | itertools | Membuat kombinasi dan iterasi |
 
 Kita akan menggunakan module-module tersebut dalam project selanjutnya.
+
+## Istilah penting
+
+| Istilah | Arti sederhana |
+|---|---|
+| Cybersecurity | Upaya melindungi perangkat, jaringan, dan data dari gangguan atau penyalahgunaan. |
+| IP address | Alamat yang digunakan untuk mengenali perangkat atau interface dalam jaringan. |
+| Port | Nomor yang membantu mengarahkan komunikasi jaringan ke layanan tertentu pada perangkat. |
+| Protokol | Aturan yang disepakati agar perangkat dapat bertukar data. |
+| Timeout | Batas waktu tunggu sebelum program berhenti menunggu suatu operasi. |
+| Library | Kumpulan kode siap pakai yang membantu program melakukan tugas tertentu. |
