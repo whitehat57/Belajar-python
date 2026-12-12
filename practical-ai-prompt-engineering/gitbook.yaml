@@ -1,0 +1,19 @@
+$schema: https://api.gitbook.com/gitbook.yaml
+version: 1
+title: Practical AI & Prompt Engineering
+description: Handbook praktis untuk memahami AI dan menyusun prompt secara efektif
+language: id
+theme: default
+structure:
+  summary: SUMMARY.md
+sidebar:
+  collapsed: false
+  links:
+    - title: "GitHub Repository"
+      url: "https://github.com/whitehat57/Belajar-python"
+      icon: github
+search: true
+pdf:
+  enabled: true
+  pageSize: A4
+  margin: 2cm

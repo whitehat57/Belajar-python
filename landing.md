@@ -48,6 +48,18 @@ Selamat datang di **Belajar Programming** — kumpulan modul pembelajaran pemrog
 > **Status:** ✅ Materi tersedia
 </div>
 
+<div style="flex: 1; min-width: 280px; padding: 24px; border: 1px solid #e0e0e0; border-radius: 12px; background: #fafafa;">
+### 🤖 [Practical AI & Prompt Engineering](./practical-ai-prompt-engineering)
+**Memahami AI dan merancang prompt yang lebih efektif**
+
+- AI Fundamentals & Large Language Models
+- Prompt Engineering Fundamentals
+- Penerapan AI untuk bisnis dan pekerjaan teknis
+- Workflow, evaluasi, dan penggunaan AI yang bertanggung jawab
+
+> **Status:** ✅ Handbook tersedia dan dikembangkan bertahap
+</div>
+
 </div>
 
 ---

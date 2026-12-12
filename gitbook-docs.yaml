@@ -30,3 +30,12 @@ site:
       content:
         directory: ./html-css
         language: id
+
+    # Practical AI & Prompt Engineering Space
+    - type: space
+      key: space-practical-ai-prompt-engineering
+      title: Practical AI & Prompt Engineering
+      path: practical-ai-prompt-engineering
+      content:
+        directory: ./practical-ai-prompt-engineering
+        language: id
