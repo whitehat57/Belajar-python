@@ -5,7 +5,7 @@
 **Version:** 1.0  
 **Language:** Bahasa Indonesia  
 **Learning Level:** Beginner to Intermediate  
-**Editorial Approach:** Whitepaper + Modern AI Practices
+**Editorial Approach:** Whitepaper + Modern AI Practices \
 **Penulis:** Danz
 
 ---
